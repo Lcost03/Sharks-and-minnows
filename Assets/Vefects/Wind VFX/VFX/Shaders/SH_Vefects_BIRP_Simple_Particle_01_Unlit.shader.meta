@@ -1,0 +1,17 @@
+fileFormatVersion: 2
+guid: ffc9873675527724390cbd4054e44c4d
+ShaderImporter:
+  externalObjects: {}
+  defaultTextures:
+  - _MainTexture: {instanceID: 0}
+  nonModifiableTextures: []
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 398180
+  packageName: Wind VFX
+  packageVersion: 1.0
+  assetPath: Assets/Vefects/Wind VFX/VFX/Shaders/SH_Vefects_BIRP_Simple_Particle_01_Unlit.shader
+  uploadId: 972052

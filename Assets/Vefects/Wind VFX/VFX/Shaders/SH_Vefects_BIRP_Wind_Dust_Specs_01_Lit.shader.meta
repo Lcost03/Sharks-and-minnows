@@ -1,0 +1,20 @@
+fileFormatVersion: 2
+guid: c456bcf2144365e4b8ac3672df49b10a
+ShaderImporter:
+  externalObjects: {}
+  defaultTextures:
+  - _LUT: {instanceID: 0}
+  - _MainTexture: {fileID: 2800000, guid: 7ee4bd8c5c91e724394a8723ddeed8cc, type: 3}
+  - _UVDTexture: {instanceID: 0}
+  - _Cutout: {fileID: 2800000, guid: 7e505bb275e04ac4892e0fe7abe90a2d, type: 3}
+  nonModifiableTextures: []
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 398180
+  packageName: Wind VFX
+  packageVersion: 1.0
+  assetPath: Assets/Vefects/Wind VFX/VFX/Shaders/SH_Vefects_BIRP_Wind_Dust_Specs_01_Lit.shader
+  uploadId: 972052
